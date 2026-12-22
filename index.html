@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Free Tools | أدوات الذكاء الاصطناعي</title>
+<meta name="description" content="اكتشف أفضل أدوات الذكاء الاصطناعي المجانية للكتابة والصور والفيديو والصوت">
+<style>
+:root {
+  --bg:#080d18;
+  --card:#111b2c;
+  --text:#f3f6ff;
+  --muted:#a4b1c8;
+  --primary:#7c5cff;
+  --cyan:#35d6e8;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Tahoma,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 7%;
+  border-bottom:1px solid #253148;
+  position:sticky;
+  top:0;
+  background:#080d18ee;
+  z-index:10;
+}
+.logo{font-size:22px;font-weight:bold}
+.logo span{color:var(--cyan)}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 10px;
+  font-size:14px;
+}
+.hero{
+  text-align:center;
+  padding:75px 20px 45px;
+  background:radial-gradient(ellipse at top,#242052,#080d18 70%);
+}
+.hero h1{font-size:38px;line-height:1.4}
+.hero h1 span{color:var(--cyan)}
+.hero p{color:var(--muted);font-size:18px}
+.search{
+  display:flex;
+  max-width:600px;
+  margin:30px auto;
+  background:var(--card);
+  border:1px solid #35425d;
+  border-radius:14px;
+  overflow:hidden;
+}
+.search input{
+  flex:1;
+  min-width:0;
+  padding:17px;
+  background:transparent;
+  border:0;
+  color:white;
+  font-size:16px;
+  outline:none;
+}
+.search button{
+  background:var(--primary);
+  border:0;
+  color:white;
+  padding:0 23px;
+  font-size:16px;
+  cursor:pointer;
+}
+.container{max-width:1100px;margin:auto;padding:35px 20px}
+.section-title{font-size:26px;margin-bottom:25px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+.card{
+  background:var(--card);
+  border:1px solid #253148;
+  padding:23px;
+  border-radius:16px;
+  transition:.2s;
+}
+.card:hover{
+  transform:translateY(-4px);
+  border-color:var(--primary);
+}
+.icon{font-size:35px}
+.card h3{margin:15px 0 10px}
+.card p{color:var(--muted);line-height:1.7}
+.card a{
+  display:inline-block;
+  margin-top:10px;
+  padding:11px 17px;
+  background:#28204b;
+  border-radius:9px;
+  color:#c7baff;
+  text-decoration:none;
+}
+.about{
+  background:var(--card);
+  padding:25px;
+  border-radius:15px;
+  line-height:1.9;
+  color:var(--muted);
+}
+footer{
+  text-align:center;
+  padding:30px;
+  border-top:1px solid #253148;
+  color:var(--muted);
+}
+.hidden{display:none!important}
+@media(max-width:600px){
+  header{padding:16px}
+  nav a{margin:0 4px;font-size:12px}
+  .hero h1{font-size:29px}
+  .hero{padding-top:50px}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card{padding:15px}
+  .card h3{font-size:16px}
+  .card p{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">AI <span>Free Tools</span></div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#tools">الأدوات</a>
+    <a href="#about">عن الموقع</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>اكتشف عالم <span>الذكاء الاصطناعي</span></h1>
+  <p>أفضل الأدوات الذكية للكتابة والصور والفيديو والصوت في مكان واحد</p>
+
+  <div class="search">
+    <input id="searchInput" type="search"
+    placeholder="ابحث عن أداة ذكاء اصطناعي...">
+    <button onclick="searchTools()">بحث</button>
+  </div>
+</section>
+
+<section class="container" id="tools">
+  <h2 class="section-title">🚀 اكتشف أدوات الذكاء الاصطناعي</h2>
+
+  <div class="grid" id="toolGrid">
+
+    <div class="card" data-name="كتابة نصوص مقالات كتابة">
+      <div class="icon">✍️</div>
+      <h3>أدوات الكتابة</h3>
+      <p>أنشئ المقالات والنصوص والأفكار باستخدام الذكاء الاصطناعي.</p>
+      <a href="https://chatgpt.com/" target="_blank">جرّب الأداة ↗</a>
+    </div>
+
+    <div class="card" data-name="صور تصميم توليد الصور">
+      <div class="icon">🎨</div>
+      <h3>أدوات الصور</h3>
+      <p>أنشئ صورًا فنية وتصاميم مذهلة باستخدام الذكاء الاصطناعي.</p>
+      <a href="https://www.canva.com/ai-image-generator/" target="_blank">جرّب الأداة ↗</a>
+    </div>
+
+    <div class="card" data-name="فيديو صناعة فيديو">
+      <div class="icon">🎬</div>
+      <h3>أدوات الفيديو</h3>
+      <p>اكتشف أدوات تساعدك على إنشاء الفيديوهات وتحريرها.</p>
+      <a href="https://www.capcut.com/" target="_blank">جرّب الأداة ↗</a>
+    </div>
+
+    <div class="card" data-name="صوت تحويل نص إلى صوت">
+      <div class="icon">🎙️</div>
+      <h3>أدوات الصوت</h3>
+      <p>حوّل النصوص إلى أصوات واستكشف أدوات الصوت الذكية.</p>
+      <a href="https://elevenlabs.io/" target="_blank">جرّب الأداة ↗</a>
+    </div>
+
+    <div class="card" data-name="ترجمة لغات">
+      <div class="icon">🌍</div>
+      <h3>أدوات الترجمة</h3>
+      <p>ترجم النصوص إلى لغات مختلفة بسرعة وسهولة.</p>
+      <a href="https://translate.google.com/" target="_blank">جرّب الأداة ↗</a>
+    </div>
+
+    <div class="card" data-name="برمجة كود تطوير مواقع">
+      <div class="icon">💻</div>
+      <h3>أدوات البرمجة</h3>
+      <p>ساعد نفسك في كتابة الأكواد وتطوير المواقع والتطبيقات.</p>
+      <a href="https://github.com/features/copilot" target="_blank">جرّب الأداة ↗</a>
+    </div>
+
+  </div>
+  <p id="noResults" class="hidden">لم يتم العثور على أدوات مطابقة.</p>
+</section>
+
+<section class="container" id="about">
+  <h2 class="section-title">📌 عن الموقع</h2>
+  <div class="about">
+    AI Free Tools هو موقع يساعدك على اكتشاف أدوات الذكاء الاصطناعي
+    المختلفة في مكان واحد.
+    هدفنا تسهيل الوصول إلى أدوات الكتابة والصور والفيديو والصوت
+    والتقنيات الحديثة للجميع.
+    <br>
+    <strong>ملاحظة:</strong> الأدوات الموجودة في الموقع تابعة لخدمات خارجية،
+    وقد تتطلب حسابًا أو اشتراكًا لبعض الميزات.
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 AI Free Tools | جميع الحقوق محفوظة</p>
+  <p>صُنع بشغف ❤️ لعالم الذكاء الاصطناعي</p>
+</footer>
+
+<script>
+function searchTools(){
+  const query=document.getElementById("searchInput")
+    .value.trim().toLowerCase();
+  const cards=document.querySelectorAll(".card");
+  let count=0;
+
+  cards.forEach(card=>{
+    const name=card.dataset.name.toLowerCase();
+    const text=card.innerText.toLowerCase();
+    const match=name.includes(query)||text.includes(query);
+    card.classList.toggle("hidden",!match);
+    if(match)count++;
+  });
+
+  document.getElementById("noResults")
+    .classList.toggle("hidden",count!==0);
+}
+
+document.getElementById("searchInput")
+.addEventListener("input",searchTools);
+</script>
+
+</body>
+</html>
