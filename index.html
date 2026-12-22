@@ -1,250 +1,157 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Free Tools | أدوات الذكاء الاصطناعي</title>
-<meta name="description" content="اكتشف أفضل أدوات الذكاء الاصطناعي المجانية للكتابة والصور والفيديو والصوت">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Free Tools | دليل أدوات الذكاء الاصطناعي</title>
+<meta name="description" content="اكتشف أكثر من 50 أداة ذكاء اصطناعي للكتابة والصور والفيديو والصوت والبرمجة والإنتاجية.">
+<meta name="theme-color" content="#080d18">
 <style>
-:root {
-  --bg:#080d18;
-  --card:#111b2c;
-  --text:#f3f6ff;
-  --muted:#a4b1c8;
-  --primary:#7c5cff;
-  --cyan:#35d6e8;
-}
+:root{--bg:#080d18;--panel:#111b2c;--panel2:#151f33;--text:#f3f6ff;--muted:#a4b1c8;--purple:#7c5cff;--cyan:#35d6e8;--border:#283650}
 *{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Arial,Tahoma,sans-serif;
-  background:var(--bg);
-  color:var(--text);
-}
-header{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:20px 7%;
-  border-bottom:1px solid #253148;
-  position:sticky;
-  top:0;
-  background:#080d18ee;
-  z-index:10;
-}
-.logo{font-size:22px;font-weight:bold}
-.logo span{color:var(--cyan)}
-nav a{
-  color:white;
-  text-decoration:none;
-  margin:0 10px;
-  font-size:14px;
-}
-.hero{
-  text-align:center;
-  padding:75px 20px 45px;
-  background:radial-gradient(ellipse at top,#242052,#080d18 70%);
-}
-.hero h1{font-size:38px;line-height:1.4}
-.hero h1 span{color:var(--cyan)}
-.hero p{color:var(--muted);font-size:18px}
-.search{
-  display:flex;
-  max-width:600px;
-  margin:30px auto;
-  background:var(--card);
-  border:1px solid #35425d;
-  border-radius:14px;
-  overflow:hidden;
-}
-.search input{
-  flex:1;
-  min-width:0;
-  padding:17px;
-  background:transparent;
-  border:0;
-  color:white;
-  font-size:16px;
-  outline:none;
-}
-.search button{
-  background:var(--primary);
-  border:0;
-  color:white;
-  padding:0 23px;
-  font-size:16px;
-  cursor:pointer;
-}
-.container{max-width:1100px;margin:auto;padding:35px 20px}
-.section-title{font-size:26px;margin-bottom:25px}
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
-}
-.card{
-  background:var(--card);
-  border:1px solid #253148;
-  padding:23px;
-  border-radius:16px;
-  transition:.2s;
-}
-.card:hover{
-  transform:translateY(-4px);
-  border-color:var(--primary);
-}
-.icon{font-size:35px}
-.card h3{margin:15px 0 10px}
-.card p{color:var(--muted);line-height:1.7}
-.card a{
-  display:inline-block;
-  margin-top:10px;
-  padding:11px 17px;
-  background:#28204b;
-  border-radius:9px;
-  color:#c7baff;
-  text-decoration:none;
-}
-.about{
-  background:var(--card);
-  padding:25px;
-  border-radius:15px;
-  line-height:1.9;
-  color:var(--muted);
-}
-footer{
-  text-align:center;
-  padding:30px;
-  border-top:1px solid #253148;
-  color:var(--muted);
-}
-.hidden{display:none!important}
-@media(max-width:600px){
-  header{padding:16px}
-  nav a{margin:0 4px;font-size:12px}
-  .hero h1{font-size:29px}
-  .hero{padding-top:50px}
-  .grid{grid-template-columns:1fr 1fr;gap:12px}
-  .card{padding:15px}
-  .card h3{font-size:16px}
-  .card p{font-size:13px}
-}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Tahoma,sans-serif;line-height:1.65}
+a{color:inherit}
+header{position:sticky;top:0;z-index:20;background:#080d18ee;border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
+.nav{max-width:1150px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-size:23px;font-weight:800;text-decoration:none;white-space:nowrap}.logo span{color:var(--cyan)}
+nav{display:flex;gap:17px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:14px}nav a:hover{color:white}
+.hero{text-align:center;padding:66px 18px 45px;background:radial-gradient(ellipse at top,#292052 0%,#10152b 42%,var(--bg) 76%)}
+.hero .tag{display:inline-block;background:#211c42;border:1px solid #494078;color:#cfc5ff;padding:5px 13px;border-radius:99px;font-size:13px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.35;margin:18px auto;max-width:850px}
+h1 span{color:var(--cyan)}
+.hero p{font-size:clamp(16px,2.5vw,20px);color:var(--muted);max-width:720px;margin:0 auto 25px}
+.search{max-width:680px;margin:28px auto 18px;display:flex;background:var(--panel);border:1px solid #3a4966;border-radius:15px;overflow:hidden}
+.search input{flex:1;min-width:0;padding:17px 18px;background:transparent;color:white;border:0;outline:none;font-size:16px}
+.search button{border:0;background:var(--purple);color:white;padding:0 25px;font-size:16px;font-weight:bold;cursor:pointer}
+.stats{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.wrap{max-width:1150px;margin:auto;padding:35px 20px}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h2{font-size:27px;margin:0 0 22px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0 25px}
+.filter{border:1px solid var(--border);background:var(--panel);color:var(--muted);padding:9px 14px;border-radius:999px;cursor:pointer}
+.filter.active,.filter:hover{background:#2b2254;border-color:var(--purple);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--border);border-radius:16px;padding:20px;display:flex;flex-direction:column;min-height:220px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-3px);border-color:var(--purple)}
+.card .emoji{font-size:30px}
+.card h3{font-size:18px;margin:7px 0 4px}
+.card p{color:var(--muted);font-size:14px;margin:0 0 14px;flex:1}
+.card .category{font-size:12px;color:var(--cyan)}
+.card a{display:inline-block;text-decoration:none;background:#29204e;color:#d8ceff;border:1px solid #453774;padding:9px 12px;border-radius:9px;text-align:center;font-weight:bold}
+.card a:hover{background:var(--purple);color:white}
+.empty{text-align:center;color:var(--muted);padding:35px;display:none}
+.about{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px;color:var(--muted)}
+.about strong{color:white}
+footer{text-align:center;color:var(--muted);border-top:1px solid var(--border);padding:28px 15px;font-size:13px}
+footer a{color:var(--cyan)}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{align-items:flex-start}.logo{font-size:20px}nav{gap:10px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr 1fr;gap:11px}.card{padding:14px;min-height:215px}.card h3{font-size:16px}.card p{font-size:13px}.card a{font-size:13px;padding:8px}.hero{padding-top:48px}.wrap{padding:28px 14px}nav a{font-size:12px}}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="logo">AI <span>Free Tools</span></div>
-  <nav>
-    <a href="#home">الرئيسية</a>
-    <a href="#tools">الأدوات</a>
-    <a href="#about">عن الموقع</a>
-  </nav>
-</header>
-
+<header><div class="nav">
+<a class="logo" href="#home">AI <span>Free Tools</span></a>
+<nav><a href="#home">الرئيسية</a><a href="#tools">الأدوات</a><a href="#about">عن الموقع</a></nav>
+</div></header>
 <section class="hero" id="home">
-  <h1>اكتشف عالم <span>الذكاء الاصطناعي</span></h1>
-  <p>أفضل الأدوات الذكية للكتابة والصور والفيديو والصوت في مكان واحد</p>
-
-  <div class="search">
-    <input id="searchInput" type="search"
-    placeholder="ابحث عن أداة ذكاء اصطناعي...">
-    <button onclick="searchTools()">بحث</button>
-  </div>
+<div class="tag">✨ دليل أدوات الذكاء الاصطناعي</div>
+<h1>كل أدوات <span>الذكاء الاصطناعي</span><br>في مكان واحد</h1>
+<p>اكتشف أدوات تساعدك على الكتابة، وصناعة الصور والفيديو، والتصميم، والبرمجة، وزيادة الإنتاجية.</p>
+<div class="search"><input id="search" type="search" placeholder="ابحث باسم الأداة أو نوعها..." aria-label="ابحث عن أداة"><button id="searchBtn">بحث</button></div>
+<div class="stats"><span>🧰 أكثر من 50 أداة</span><span>📱 مناسب للهاتف</span><span>🌐 روابط مباشرة</span></div>
 </section>
-
-<section class="container" id="tools">
-  <h2 class="section-title">🚀 اكتشف أدوات الذكاء الاصطناعي</h2>
-
-  <div class="grid" id="toolGrid">
-
-    <div class="card" data-name="كتابة نصوص مقالات كتابة">
-      <div class="icon">✍️</div>
-      <h3>أدوات الكتابة</h3>
-      <p>أنشئ المقالات والنصوص والأفكار باستخدام الذكاء الاصطناعي.</p>
-      <a href="https://chatgpt.com/" target="_blank">جرّب الأداة ↗</a>
-    </div>
-
-    <div class="card" data-name="صور تصميم توليد الصور">
-      <div class="icon">🎨</div>
-      <h3>أدوات الصور</h3>
-      <p>أنشئ صورًا فنية وتصاميم مذهلة باستخدام الذكاء الاصطناعي.</p>
-      <a href="https://www.canva.com/ai-image-generator/" target="_blank">جرّب الأداة ↗</a>
-    </div>
-
-    <div class="card" data-name="فيديو صناعة فيديو">
-      <div class="icon">🎬</div>
-      <h3>أدوات الفيديو</h3>
-      <p>اكتشف أدوات تساعدك على إنشاء الفيديوهات وتحريرها.</p>
-      <a href="https://www.capcut.com/" target="_blank">جرّب الأداة ↗</a>
-    </div>
-
-    <div class="card" data-name="صوت تحويل نص إلى صوت">
-      <div class="icon">🎙️</div>
-      <h3>أدوات الصوت</h3>
-      <p>حوّل النصوص إلى أصوات واستكشف أدوات الصوت الذكية.</p>
-      <a href="https://elevenlabs.io/" target="_blank">جرّب الأداة ↗</a>
-    </div>
-
-    <div class="card" data-name="ترجمة لغات">
-      <div class="icon">🌍</div>
-      <h3>أدوات الترجمة</h3>
-      <p>ترجم النصوص إلى لغات مختلفة بسرعة وسهولة.</p>
-      <a href="https://translate.google.com/" target="_blank">جرّب الأداة ↗</a>
-    </div>
-
-    <div class="card" data-name="برمجة كود تطوير مواقع">
-      <div class="icon">💻</div>
-      <h3>أدوات البرمجة</h3>
-      <p>ساعد نفسك في كتابة الأكواد وتطوير المواقع والتطبيقات.</p>
-      <a href="https://github.com/features/copilot" target="_blank">جرّب الأداة ↗</a>
-    </div>
-
-  </div>
-  <p id="noResults" class="hidden">لم يتم العثور على أدوات مطابقة.</p>
-</section>
-
-<section class="container" id="about">
-  <h2 class="section-title">📌 عن الموقع</h2>
-  <div class="about">
-    AI Free Tools هو موقع يساعدك على اكتشاف أدوات الذكاء الاصطناعي
-    المختلفة في مكان واحد.
-    هدفنا تسهيل الوصول إلى أدوات الكتابة والصور والفيديو والصوت
-    والتقنيات الحديثة للجميع.
-    <br>
-    <strong>ملاحظة:</strong> الأدوات الموجودة في الموقع تابعة لخدمات خارجية،
-    وقد تتطلب حسابًا أو اشتراكًا لبعض الميزات.
-  </div>
-</section>
-
-<footer>
-  <p>© 2026 AI Free Tools | جميع الحقوق محفوظة</p>
-  <p>صُنع بشغف ❤️ لعالم الذكاء الاصطناعي</p>
-</footer>
-
+<main class="wrap" id="tools">
+<div class="section-head"><h2>🚀 اكتشف الأدوات</h2><span id="count" style="color:var(--muted)">50 أداة</span></div>
+<div class="filters" id="filters">
+<button class="filter active" data-filter="all">الكل</button>
+<button class="filter" data-filter="writing">الكتابة والبحث</button>
+<button class="filter" data-filter="image">الصور والتصميم</button>
+<button class="filter" data-filter="video">الفيديو</button>
+<button class="filter" data-filter="audio">الصوت</button>
+<button class="filter" data-filter="code">البرمجة</button>
+<button class="filter" data-filter="productivity">الإنتاجية</button>
+<button class="filter" data-filter="learning">التعلّم</button>
+</div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty">لم نجد أدوات تطابق بحثك. جرّب كلمة أخرى.</div>
+</main>
+<section class="wrap" id="about"><h2>📌 عن AI Free Tools</h2><div class="about">
+<strong>AI Free Tools</strong> دليل بسيط يجمع روابط أدوات الذكاء الاصطناعي في مكان واحد، لتسهيل اكتشاف الخدمات المناسبة للكتابة والتصميم وصناعة المحتوى والتعلّم والعمل.
+<br>بعض الخدمات مجانية بالكامل، وبعضها يقدم خطة مجانية محدودة أو قد يتطلب حسابًا. الأدوات وروابطها تابعة لمواقعها الأصلية وقد تتغير شروطها مع الوقت.
+</div></section>
+<footer>© 2026 AI Free Tools · صُنع بشغف ❤️<br><a href="#home">العودة إلى الأعلى ↑</a></footer>
 <script>
-function searchTools(){
-  const query=document.getElementById("searchInput")
-    .value.trim().toLowerCase();
-  const cards=document.querySelectorAll(".card");
-  let count=0;
-
-  cards.forEach(card=>{
-    const name=card.dataset.name.toLowerCase();
-    const text=card.innerText.toLowerCase();
-    const match=name.includes(query)||text.includes(query);
-    card.classList.toggle("hidden",!match);
-    if(match)count++;
-  });
-
-  document.getElementById("noResults")
-    .classList.toggle("hidden",count!==0);
+const tools=[
+["ChatGPT","مساعد ذكي للكتابة والإجابة عن الأسئلة وتوليد الأفكار.","writing","✍️","https://chatgpt.com/"],
+["Google Gemini","مساعد للبحث والكتابة وتحليل الأفكار والملفات.","writing","✨","https://gemini.google.com/"],
+["Claude","مساعد ذكي للكتابة والتلخيص وتحليل المستندات.","writing","🧠","https://claude.ai/"],
+["Microsoft Copilot","مساعد للبحث والكتابة والإنتاجية.","writing","💡","https://copilot.microsoft.com/"],
+["Perplexity","بحث ذكي يعرض إجابات مدعومة بالمصادر.","writing","🔎","https://www.perplexity.ai/"],
+["Grammarly","تحسين الكتابة الإنجليزية والتدقيق اللغوي.","writing","📝","https://www.grammarly.com/"],
+["QuillBot","إعادة صياغة النصوص وتلخيصها وأدوات الكتابة.","writing","📄","https://quillbot.com/"],
+["DeepL Translator","ترجمة نصوص بين لغات متعددة.","writing","🌍","https://www.deepl.com/translator"],
+["Notion AI","تلخيص الملاحظات وتنظيم الكتابة والعمل.","writing","📚","https://www.notion.so/product/ai"],
+["Jasper","مساعد لإنشاء محتوى تسويقي ونصوص إعلانية.","writing","📣","https://www.jasper.ai/"],
+["DALL·E","توليد صور من وصف مكتوب.","image","🎨","https://openai.com/"],
+["Adobe Firefly","إنشاء صور وتأثيرات إبداعية بالذكاء الاصطناعي.","image","🪄","https://firefly.adobe.com/"],
+["Canva AI","تصميم صور ومنشورات وعروض بمساعدة AI.","image","🖼️","https://www.canva.com/"],
+["Leonardo AI","توليد صور فنية وأصول إبداعية.","image","🦄","https://leonardo.ai/"],
+["Ideogram","إنشاء صور وتصاميم مع كتابة داخل الصورة.","image","🔤","https://ideogram.ai/"],
+["Playground AI","إنشاء صور وتعديلها بأساليب مختلفة.","image","🛝","https://playground.com/"],
+["Microsoft Designer","إنشاء تصاميم وصور ومنشورات بسهولة.","image","🧩","https://designer.microsoft.com/"],
+["remove.bg","إزالة خلفية الصور بسرعة.","image","✂️","https://www.remove.bg/"],
+["Pixlr","تحرير الصور وأدوات تصميم عبر المتصفح.","image","🖌️","https://pixlr.com/"],
+["Clipdrop","أدوات تحسين الصور وإزالة العناصر والخلفيات.","image","📸","https://clipdrop.co/"],
+["Runway","أدوات إنشاء الفيديو وتحريره بالذكاء الاصطناعي.","video","🎬","https://runwayml.com/"],
+["Pika","إنشاء مقاطع فيديو من النص أو الصور.","video","🎞️","https://pika.art/"],
+["Luma Dream Machine","توليد فيديوهات من أوصاف وصور.","video","🌌","https://lumalabs.ai/dream-machine"],
+["Kling AI","إنشاء فيديوهات بالذكاء الاصطناعي.","video","🎥","https://klingai.com/"],
+["InVideo AI","تحويل الأفكار والنصوص إلى فيديوهات.","video","📽️","https://invideo.io/"],
+["VEED","تحرير الفيديو وإضافة الترجمة والتأثيرات.","video","✂️","https://www.veed.io/"],
+["CapCut","تعديل الفيديو وصناعة محتوى قصير.","video","📱","https://www.capcut.com/"],
+["HeyGen","إنشاء فيديوهات بأفاتار وأصوات رقمية.","video","🧑‍💻","https://www.heygen.com/"],
+["Synthesia","إنشاء فيديوهات تقديمية بمقدّمين افتراضيين.","video","🗣️","https://www.synthesia.io/"],
+["Descript","تحرير الفيديو والصوت عن طريق النص.","video","🎛️","https://www.descript.com/"],
+["ElevenLabs","توليد أصوات واقعية وتحويل النص إلى كلام.","audio","🎙️","https://elevenlabs.io/"],
+["Murf AI","إنشاء تعليق صوتي بأصوات اصطناعية.","audio","🎧","https://murf.ai/"],
+["Suno","توليد أغانٍ وموسيقى من وصف أو كلمات.","audio","🎵","https://suno.com/"],
+["Udio","إنشاء موسيقى وأغانٍ بالذكاء الاصطناعي.","audio","🎼","https://www.udio.com/"],
+["Adobe Podcast","تحسين جودة التسجيلات الصوتية والكلام.","audio","🎚️","https://podcast.adobe.com/"],
+["Whisper","تحويل الكلام المسجل إلى نص؛ تتوفر تطبيقات وخدمات مختلفة.","audio","🗒️","https://openai.com/"],
+["Auphonic","تحسين مستوى الصوت وتنقية التسجيلات.","audio","🔊","https://auphonic.com/"],
+["Krisp","تقليل ضوضاء الخلفية في المكالمات.","audio","🔇","https://krisp.ai/"],
+["GitHub Copilot","مساعد برمجة واقتراح أكواد داخل أدوات التطوير.","code","💻","https://github.com/features/copilot"],
+["Replit","كتابة وتشغيل مشاريع برمجية عبر المتصفح بمساعدة AI.","code","🧑‍💻","https://replit.com/"],
+["Cursor","محرر أكواد بمساعدة الذكاء الاصطناعي.","code","⌨️","https://cursor.com/"],
+["Codeium / Windsurf","مساعد برمجة وميزات إكمال وكتابة الأكواد.","code","🌊","https://windsurf.com/"],
+["Tabnine","إكمال الأكواد ومساعدة المطورين.","code","🧩","https://www.tabnine.com/"],
+["v0 by Vercel","إنشاء واجهات ومكونات مواقع من وصف نصي.","code","🖥️","https://v0.dev/"],
+["Bolt.new","إنشاء تطبيقات ومواقع من خلال وصف الفكرة.","code","⚡","https://bolt.new/"],
+["Lovable","بناء تطبيقات ويب باستخدام وصف باللغة الطبيعية.","code","💗","https://lovable.dev/"],
+["Google AI Studio","تجربة نماذج Gemini وبناء نماذج أولية.","code","🧪","https://aistudio.google.com/"],
+["NotebookLM","فهم المصادر والملفات وإنشاء ملخصات وملاحظات.","learning","📓","https://notebooklm.google/"],
+["Khan Academy Khanmigo","مساعد تعليمي للتعلّم والتدريب.","learning","🎓","https://www.khanacademy.org/"],
+["Duolingo","تعلّم اللغات من خلال تمارين تفاعلية.","learning","🦉","https://www.duolingo.com/"],
+["Quizlet","بطاقات تعليمية واختبارات للمراجعة.","learning","🗂️","https://quizlet.com/"],
+["Otter.ai","تفريغ الاجتماعات والمحادثات إلى نصوص وملاحظات.","productivity","📋","https://otter.ai/"],
+["Zapier","ربط التطبيقات وأتمتة المهام المتكررة.","productivity","🔗","https://zapier.com/"],
+["Make","إنشاء تدفقات عمل وأتمتة بين الخدمات.","productivity","⚙️","https://www.make.com/"],
+["ClickUp AI","تنظيم المهام والمشاريع ومساعدة فرق العمل.","productivity","✅","https://clickup.com/ai"],
+["Tome","إنشاء عروض وأفكار مرئية بمساعدة AI.","productivity","📊","https://tome.app/"]
+];
+const names={writing:"الكتابة والبحث",image:"الصور والتصميم",video:"الفيديو",audio:"الصوت",code:"البرمجة",productivity:"الإنتاجية",learning:"التعلّم"};
+let active="all";
+const grid=document.getElementById("grid"),search=document.getElementById("search"),empty=document.getElementById("empty"),count=document.getElementById("count");
+function render(){
+ const q=search.value.trim().toLowerCase();
+ const filtered=tools.filter(t=>(active==="all"||t[2]===active)&&t.join(" ").toLowerCase().includes(q));
+ grid.innerHTML=filtered.map(t=>`<article class="card"><div class="emoji">${t[3]}</div><div class="category">${names[t[2]]}</div><h3>${t[0]}</h3><p>${t[1]}</p><a href="${t[4]}" target="_blank" rel="noopener noreferrer">زيارة الأداة ↗</a></article>`).join("");
+ count.textContent=`${filtered.length} أداة`;
+ empty.style.display=filtered.length?"none":"block";
 }
-
-document.getElementById("searchInput")
-.addEventListener("input",searchTools);
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.filter;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));render()}));
+search.addEventListener("input",render);document.getElementById("searchBtn").addEventListener("click",render);render();
 </script>
-
 </body>
 </html>
